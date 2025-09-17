@@ -1,0 +1,20 @@
+[package]
+name = "escrow_contract"
+version = "0.1.0"
+edition = "2021"
+description = "Solana Escrow Smart Contract using Anchor"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "escrow_contract"
+
+[dependencies]
+anchor-lang = "0.30.1"
+anchor-spl = "0.30.1"
+
+[features]
+default = []
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
